@@ -2,7 +2,6 @@
 
 **Inference-Time Backdoor Removal Without Retraining via Subspace Projection and Gated Smoothing**
 
-*ECCV 2026*
 
 ## Overview
 
@@ -126,7 +125,6 @@ Open `notebooks/InstantForget_ECCV_Colab.ipynb` in Google Colab for a self-conta
 @inproceedings{instantforget2026,
   title={InstantForget: Inference-Time Backdoor Removal Without Retraining via Subspace Projection and Gated Smoothing},
   author={Anonymous},
-  booktitle={European Conference on Computer Vision (ECCV)},
   year={2026}
 }
 ```
