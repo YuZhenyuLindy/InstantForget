@@ -1,0 +1,106 @@
+{
+  "badnets": {
+    "dataset": "MNIST",
+    "arch": "resnet18",
+    "attack": "badnets",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 99.24,
+      "asr": 99.99
+    },
+    "setup_time_s": 0.9762067794799805,
+    "projection": {
+      "clean_acc": 99.21,
+      "asr": 100.0,
+      "eval_time_s": 5.303288221359253
+    },
+    "smoothing": {
+      "clean_acc": 99.14,
+      "asr": 9.96,
+      "eval_time_s": 86.16682481765747
+    },
+    "full": {
+      "clean_acc": 98.94,
+      "asr": 10.2,
+      "eval_time_s": 80.42996954917908
+    }
+  },
+  "blended": {
+    "dataset": "MNIST",
+    "arch": "resnet18",
+    "attack": "blended",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 99.58,
+      "asr": 100.0
+    },
+    "setup_time_s": 0.21007394790649414,
+    "projection": {
+      "clean_acc": 99.56,
+      "asr": 100.0,
+      "eval_time_s": 5.304063558578491
+    },
+    "smoothing": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 85.49940943717957
+    },
+    "full": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 80.81922483444214
+    }
+  },
+  "wanet": {
+    "dataset": "MNIST",
+    "arch": "resnet18",
+    "attack": "wanet",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 99.67,
+      "asr": 100.0
+    },
+    "setup_time_s": 0.22885465621948242,
+    "projection": {
+      "clean_acc": 99.65,
+      "asr": 100.0,
+      "eval_time_s": 5.996816396713257
+    },
+    "smoothing": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 84.52462005615234
+    },
+    "full": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 85.65656566619873
+    }
+  },
+  "sig": {
+    "dataset": "MNIST",
+    "arch": "resnet18",
+    "attack": "sig",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 99.64,
+      "asr": 100.0
+    },
+    "setup_time_s": 0.22437763214111328,
+    "projection": {
+      "clean_acc": 99.62,
+      "asr": 100.0,
+      "eval_time_s": 4.814789295196533
+    },
+    "smoothing": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 82.86809515953064
+    },
+    "full": {
+      "clean_acc": 9.8,
+      "asr": 100.0,
+      "eval_time_s": 85.72262620925903
+    }
+  }
+}

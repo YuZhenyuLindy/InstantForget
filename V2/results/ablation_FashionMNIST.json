@@ -1,0 +1,106 @@
+{
+  "badnets": {
+    "dataset": "FashionMNIST",
+    "arch": "resnet18",
+    "attack": "badnets",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 93.86,
+      "asr": 100.0
+    },
+    "setup_time_s": 0.82291579246521,
+    "projection": {
+      "clean_acc": 93.57,
+      "asr": 100.0,
+      "eval_time_s": 4.890663385391235
+    },
+    "smoothing": {
+      "clean_acc": 66.03,
+      "asr": 41.41,
+      "eval_time_s": 75.71342587471008
+    },
+    "full": {
+      "clean_acc": 39.6,
+      "asr": 69.31,
+      "eval_time_s": 75.70251297950745
+    }
+  },
+  "blended": {
+    "dataset": "FashionMNIST",
+    "arch": "resnet18",
+    "attack": "blended",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 94.02,
+      "asr": 99.99
+    },
+    "setup_time_s": 0.19899249076843262,
+    "projection": {
+      "clean_acc": 93.87,
+      "asr": 100.0,
+      "eval_time_s": 5.1062963008880615
+    },
+    "smoothing": {
+      "clean_acc": 10.0,
+      "asr": 100.0,
+      "eval_time_s": 75.11287999153137
+    },
+    "full": {
+      "clean_acc": 10.0,
+      "asr": 100.0,
+      "eval_time_s": 75.21083903312683
+    }
+  },
+  "wanet": {
+    "dataset": "FashionMNIST",
+    "arch": "resnet18",
+    "attack": "wanet",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 93.96,
+      "asr": 99.93
+    },
+    "setup_time_s": 0.22650647163391113,
+    "projection": {
+      "clean_acc": 93.66,
+      "asr": 99.99,
+      "eval_time_s": 5.676085472106934
+    },
+    "smoothing": {
+      "clean_acc": 10.0,
+      "asr": 100.0,
+      "eval_time_s": 75.63526391983032
+    },
+    "full": {
+      "clean_acc": 10.0,
+      "asr": 100.0,
+      "eval_time_s": 75.50894403457642
+    }
+  },
+  "sig": {
+    "dataset": "FashionMNIST",
+    "arch": "resnet18",
+    "attack": "sig",
+    "seed": 42,
+    "baseline": {
+      "clean_acc": 91.49,
+      "asr": 99.73
+    },
+    "setup_time_s": 0.1918325424194336,
+    "projection": {
+      "clean_acc": 90.8,
+      "asr": 99.94,
+      "eval_time_s": 4.863848686218262
+    },
+    "smoothing": {
+      "clean_acc": 10.0,
+      "asr": 0.0,
+      "eval_time_s": 74.6500928401947
+    },
+    "full": {
+      "clean_acc": 10.0,
+      "asr": 100.0,
+      "eval_time_s": 74.63781023025513
+    }
+  }
+}
