@@ -1,0 +1,26 @@
+causal-tracing-cv phase1: trigger=badnets seed=0 n=1000
+loaded checkpoint: /scr/user/yuzhenyu/mydir/unlearn/instaForget/experiments/T2-phase-transition/results/badnets__0/ckpt.pt
+p_corrupt=0.9824  n_samples=1000
+  backbone.4.0        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.4.1        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.5.0        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.5.1        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.6.0        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.6.1        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.7.0        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+  backbone.7.1        AIE=+0.8748 ± 0.3189   p_restored=0.1076
+wrote aie_block.csv
+causal-tracing-cv phase1: trigger=badnets seed=0 n=1000
+loaded checkpoint: /scr/user/yuzhenyu/mydir/unlearn/instaForget/experiments/T2-phase-transition/results/badnets__0/ckpt.pt
+[AIE] p_corrupt=0.9824  n_samples=1000
+wrote aie_block.csv
+[shift] n_samples=1000
+  backbone.4.0        rel_shift=0.2038  cos_dist=0.0224  spatial_sparsity=0.9389
+  backbone.4.1        rel_shift=0.2215  cos_dist=0.0261  spatial_sparsity=0.9192
+  backbone.5.0        rel_shift=0.2982  cos_dist=0.0457  spatial_sparsity=0.8770
+  backbone.5.1        rel_shift=0.3280  cos_dist=0.0547  spatial_sparsity=0.8427
+  backbone.6.0        rel_shift=0.5578  cos_dist=0.1391  spatial_sparsity=0.7523
+  backbone.6.1        rel_shift=0.6156  cos_dist=0.1638  spatial_sparsity=0.6194
+  backbone.7.0        rel_shift=1.3794  cos_dist=0.4237  spatial_sparsity=0.3302
+  backbone.7.1        rel_shift=1.0070  cos_dist=0.5516  spatial_sparsity=0.0010
+wrote shift_block.csv

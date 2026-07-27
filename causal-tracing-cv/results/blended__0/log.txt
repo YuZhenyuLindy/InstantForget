@@ -1,0 +1,16 @@
+causal-tracing-cv phase1: trigger=blended seed=0 n=1000
+loaded checkpoint: /scr/user/yuzhenyu/mydir/unlearn/instaForget/experiments/T2-phase-transition/results/blended__0/ckpt.pt
+[AIE] p_corrupt=0.9994  n_samples=1000
+wrote aie_block.csv
+[shift] n_samples=1000
+  backbone.4.0        rel_shift=0.7960  cos_dist=0.2375  spatial_sparsity=0.0000
+  backbone.4.1        rel_shift=0.9987  cos_dist=0.3481  spatial_sparsity=0.0000
+  backbone.5.0        rel_shift=0.9568  cos_dist=0.4266  spatial_sparsity=0.0000
+  backbone.5.1        rel_shift=0.9893  cos_dist=0.4590  spatial_sparsity=0.0000
+  backbone.6.0        rel_shift=1.1802  cos_dist=0.6457  spatial_sparsity=0.0000
+  backbone.6.1        rel_shift=1.2571  cos_dist=0.6904  spatial_sparsity=0.0000
+  backbone.7.0        rel_shift=1.6291  cos_dist=0.7213  spatial_sparsity=0.0000
+  backbone.7.1        rel_shift=1.0953  cos_dist=0.6826  spatial_sparsity=0.0000
+wrote shift_block.csv
+causal-tracing-cv phase1: trigger=blended seed=0 n=1000
+[skip] both aie_block.csv and shift_block.csv already have 8 rows; pass --force to recompute

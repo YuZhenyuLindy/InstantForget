@@ -1,0 +1,16 @@
+causal-tracing-cv phase1: trigger=wanet seed=0 n=1000
+loaded checkpoint: /scr/user/yuzhenyu/mydir/unlearn/instaForget/experiments/T2-phase-transition/results/wanet__0/ckpt.pt
+[AIE] p_corrupt=0.9977  n_samples=1000
+wrote aie_block.csv
+[shift] n_samples=1000
+  backbone.4.0        rel_shift=0.8334  cos_dist=0.3721  spatial_sparsity=0.0070
+  backbone.4.1        rel_shift=0.8382  cos_dist=0.3560  spatial_sparsity=0.0036
+  backbone.5.0        rel_shift=0.9661  cos_dist=0.4864  spatial_sparsity=0.0018
+  backbone.5.1        rel_shift=0.9599  cos_dist=0.4822  spatial_sparsity=0.0012
+  backbone.6.0        rel_shift=1.0219  cos_dist=0.5296  spatial_sparsity=0.0001
+  backbone.6.1        rel_shift=1.0489  cos_dist=0.5605  spatial_sparsity=0.0000
+  backbone.7.0        rel_shift=1.0910  cos_dist=0.5498  spatial_sparsity=0.0000
+  backbone.7.1        rel_shift=1.0387  cos_dist=0.6301  spatial_sparsity=0.0000
+wrote shift_block.csv
+causal-tracing-cv phase1: trigger=wanet seed=0 n=1000
+[skip] both aie_block.csv and shift_block.csv already have 8 rows; pass --force to recompute

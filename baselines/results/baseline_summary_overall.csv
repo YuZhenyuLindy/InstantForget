@@ -1,0 +1,13 @@
+defense,defense_label,n,asr,acc
+anp,ANP,0,NA,NA
+clp,CLP,0,NA,NA
+fp,Fine-Pruning,12,0.334±0.214,0.942±0.003
+fst,FST,0,NA,NA
+ft,FT,0,NA,NA
+ft-sam,FT-SAM,0,NA,NA
+i-bau,I-BAU,12,0.574±0.299,0.926±0.008
+nad,NAD,12,0.330±0.375,0.941±0.007
+nc,NC,0,NA,NA
+npd,NPD,12,0.365±0.316,0.931±0.016
+rnp,RNP,6,0.814±0.396,0.096±0.008
+sau,SAU,0,NA,NA

@@ -1,0 +1,14 @@
+causal-tracing-cv phase1: trigger=sig seed=0 n=1000
+loaded checkpoint: /scr/user/yuzhenyu/mydir/unlearn/instaForget/experiments/T2-phase-transition/results/sig__0/ckpt.pt
+[AIE] p_corrupt=0.9993  n_samples=1000
+wrote aie_block.csv
+[shift] n_samples=1000
+  backbone.4.0        rel_shift=0.3328  cos_dist=0.0538  spatial_sparsity=0.0000
+  backbone.4.1        rel_shift=0.4298  cos_dist=0.0943  spatial_sparsity=0.0000
+  backbone.5.0        rel_shift=0.6666  cos_dist=0.2043  spatial_sparsity=0.0000
+  backbone.5.1        rel_shift=0.6775  cos_dist=0.2258  spatial_sparsity=0.0000
+  backbone.6.0        rel_shift=0.9232  cos_dist=0.3729  spatial_sparsity=0.0000
+  backbone.6.1        rel_shift=1.0279  cos_dist=0.4303  spatial_sparsity=0.0000
+  backbone.7.0        rel_shift=1.8132  cos_dist=0.6703  spatial_sparsity=0.0000
+  backbone.7.1        rel_shift=1.1114  cos_dist=0.6974  spatial_sparsity=0.0000
+wrote shift_block.csv

@@ -1,0 +1,172 @@
+=== BackdoorBench baseline summary ===
+
+defense,trigger,n,asr,acc
+anp,badnets,0,NA,NA
+anp,blended,0,NA,NA
+anp,sig,0,NA,NA
+anp,wanet,0,NA,NA
+clp,badnets,0,NA,NA
+clp,blended,0,NA,NA
+clp,sig,0,NA,NA
+clp,wanet,0,NA,NA
+fp,badnets,3,0.207±0.025,0.943±0.002
+fp,blended,3,0.411±0.084,0.940±0.003
+fp,sig,3,0.099±0.005,0.941±0.003
+fp,wanet,3,0.621±0.077,0.944±0.002
+fst,badnets,0,NA,NA
+fst,blended,0,NA,NA
+fst,sig,0,NA,NA
+fst,wanet,0,NA,NA
+ft,badnets,0,NA,NA
+ft,blended,0,NA,NA
+ft,sig,0,NA,NA
+ft,wanet,0,NA,NA
+ft-sam,badnets,0,NA,NA
+ft-sam,blended,0,NA,NA
+ft-sam,sig,0,NA,NA
+ft-sam,wanet,0,NA,NA
+i-bau,badnets,3,0.259±0.154,0.925±0.013
+i-bau,blended,3,0.581±0.175,0.921±0.007
+i-bau,sig,3,0.633±0.418,0.924±0.002
+i-bau,wanet,3,0.824±0.118,0.932±0.006
+nad,badnets,3,0.104±0.001,0.941±0.009
+nad,blended,3,0.171±0.062,0.939±0.008
+nad,sig,3,0.099±0.004,0.940±0.007
+nad,wanet,3,0.947±0.065,0.943±0.007
+nc,badnets,0,NA,NA
+nc,blended,0,NA,NA
+nc,sig,0,NA,NA
+nc,wanet,0,NA,NA
+npd,badnets,3,0.629±0.220,0.935±0.002
+npd,blended,3,0.127±0.002,0.939±0.002
+npd,sig,3,0.241±0.241,0.912±0.026
+npd,wanet,3,0.465±0.464,0.937±0.001
+rnp,badnets,3,1.000±0.000,0.101±0.001
+rnp,blended,3,0.629±0.537,0.092±0.010
+rnp,sig,0,NA,NA
+rnp,wanet,0,NA,NA
+sau,badnets,0,NA,NA
+sau,blended,0,NA,NA
+sau,sig,0,NA,NA
+sau,wanet,0,NA,NA
+
+defense,n,asr,acc
+anp,0,NA,NA
+clp,0,NA,NA
+fp,12,0.334±0.214,0.942±0.003
+fst,0,NA,NA
+ft,0,NA,NA
+ft-sam,0,NA,NA
+i-bau,12,0.574±0.299,0.926±0.008
+nad,12,0.330±0.375,0.941±0.007
+nc,0,NA,NA
+npd,12,0.365±0.316,0.931±0.016
+rnp,6,0.814±0.396,0.096±0.008
+sau,0,NA,NA
+
+=== 3-seed mean ASR (ACC) per defense x trigger ===
+defense            badnets         blended             sig           wanet
+anp                     --              --              --              --
+clp                     --              --              --              --
+fp            0.207(0.943)    0.411(0.940)    0.099(0.941)    0.621(0.944)
+fst                     --              --              --              --
+ft                      --              --              --              --
+ft-sam                  --              --              --              --
+i-bau         0.259(0.925)    0.581(0.921)    0.633(0.924)    0.824(0.932)
+nad           0.104(0.941)    0.171(0.939)    0.099(0.940)    0.947(0.943)
+nc                      --              --              --              --
+npd           0.629(0.935)    0.127(0.939)    0.241(0.912)    0.465(0.937)
+rnp           1.000(0.101)    0.629(0.092)              --              --
+sau                     --              --              --              --
+
+[!] 90 cells missing acc/asr:
+   badnets_s0/anp
+   badnets_s0/clp
+   badnets_s0/nc
+   badnets_s0/ft
+   badnets_s0/ft-sam
+   badnets_s0/sau
+   badnets_s0/fst
+   badnets_s1/anp
+   badnets_s1/clp
+   badnets_s1/nc
+   badnets_s1/ft
+   badnets_s1/ft-sam
+   badnets_s1/sau
+   badnets_s1/fst
+   badnets_s2/anp
+   badnets_s2/clp
+   badnets_s2/nc
+   badnets_s2/ft
+   badnets_s2/ft-sam
+   badnets_s2/sau
+   badnets_s2/fst
+   blended_s0/anp
+   blended_s0/clp
+   blended_s0/nc
+   blended_s0/ft
+   blended_s0/ft-sam
+   blended_s0/sau
+   blended_s0/fst
+   blended_s1/anp
+   blended_s1/clp
+   blended_s1/nc
+   blended_s1/ft
+   blended_s1/ft-sam
+   blended_s1/sau
+   blended_s1/fst
+   blended_s2/anp
+   blended_s2/clp
+   blended_s2/nc
+   blended_s2/ft
+   blended_s2/ft-sam
+   blended_s2/sau
+   blended_s2/fst
+   wanet_s0/anp
+   wanet_s0/rnp
+   wanet_s0/clp
+   wanet_s0/nc
+   wanet_s0/ft
+   wanet_s0/ft-sam
+   wanet_s0/sau
+   wanet_s0/fst
+   wanet_s1/anp
+   wanet_s1/rnp
+   wanet_s1/clp
+   wanet_s1/nc
+   wanet_s1/ft
+   wanet_s1/ft-sam
+   wanet_s1/sau
+   wanet_s1/fst
+   wanet_s2/anp
+   wanet_s2/rnp
+   wanet_s2/clp
+   wanet_s2/nc
+   wanet_s2/ft
+   wanet_s2/ft-sam
+   wanet_s2/sau
+   wanet_s2/fst
+   sig_s0/anp
+   sig_s0/rnp
+   sig_s0/clp
+   sig_s0/nc
+   sig_s0/ft
+   sig_s0/ft-sam
+   sig_s0/sau
+   sig_s0/fst
+   sig_s1/anp
+   sig_s1/rnp
+   sig_s1/clp
+   sig_s1/nc
+   sig_s1/ft
+   sig_s1/ft-sam
+   sig_s1/sau
+   sig_s1/fst
+   sig_s2/anp
+   sig_s2/rnp
+   sig_s2/clp
+   sig_s2/nc
+   sig_s2/ft
+   sig_s2/ft-sam
+   sig_s2/sau
+   sig_s2/fst
