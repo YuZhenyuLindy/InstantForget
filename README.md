@@ -2,13 +2,8 @@
 
 *Why Direction Erasure Fails on Distributed Backdoors, and a Clean-Calibrated Reset That Crosses the Boundary*
 
-Reference implementation for the AAAI submission (anonymous, double-blind). The
-code covers the full pipeline: the oracle projection audit and the Logit
-Triplet Gap (LTG) diagnosis of *why* direction erasure fails, and the
-clean-calibrated gated reset (InstantForget) that fixes it, together with every
-baseline and stress test reported in the paper.
 
-## Method in one paragraph
+## Method
 
 A backdoor is unlearned at inference time with **no retraining and no weight
 updates**. A clean-calibrated **Mahalanobis gate** flags anomalous penultimate
@@ -21,7 +16,7 @@ target class. Theorem 1 (LTG) explains why erasing a direction cannot flip a
 positive-gap trigger, and Proposition 1 shows the reset provably crosses the
 boundary.
 
-## Repository layout
+## Repository
 
 Each subproject is self-contained (its own `src/`, `scripts/`, and, where
 present, `DESIGN.md`). Roughly, the mapping to the paper is:
