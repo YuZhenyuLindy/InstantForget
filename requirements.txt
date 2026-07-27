@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pillow>=9.0
+matplotlib>=3.7
+pyyaml>=6.0
+kagglehub>=0.2          # only for downloading the Brain Tumor MRI dataset (cross-domain)

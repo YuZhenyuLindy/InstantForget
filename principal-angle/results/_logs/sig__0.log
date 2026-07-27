@@ -1,0 +1,16 @@
+E09 trigger=sig seed=0 target=0
+loaded ../T2-phase-transition/results/sig__0/ckpt.pt
+Files already downloaded and verified
+Files already downloaded and verified
+extracting features for 2000 samples...
+  H_c=(2000, 512), H_t=(2000, 512), labels in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+U: (512, 9); T: (512, 9)
+principal angles (deg): min=1.73, mean=4.43, max=17.97
+computing gradient on 1000 triggered samples...
+||g||=2.0778
+|<g, U_top1>| = 0.9280
+frac of g in U_top1: 0.8612
+frac of g in U_top4: 0.8624
+frac of g in U_top9: 0.8645
+frac of g in T: 0.9522
+wrote principal_angle.json

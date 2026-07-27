@@ -1,0 +1,14 @@
+E09 trigger=badnets seed=0 target=0
+loaded ../T2-phase-transition/results/badnets__0/ckpt.pt
+extracting features for 2000 samples...
+  H_c=(2000, 512), H_t=(2000, 512), labels in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+U: (512, 9); T: (512, 9)
+principal angles (deg): min=4.45, mean=7.51, max=12.88
+computing gradient on 1000 triggered samples...
+||g||=2.1208
+|<g, U_top1>| = 0.9596
+frac of g in U_top1: 0.9209
+frac of g in U_top4: 0.9221
+frac of g in U_top9: 0.9230
+frac of g in T: 0.9361
+wrote principal_angle.json

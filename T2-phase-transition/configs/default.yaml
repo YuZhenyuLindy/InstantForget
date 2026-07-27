@@ -1,0 +1,48 @@
+# T2 phase-transition experiment — default configuration.
+# All experiment-wide constants live here; per-run overrides via CLI.
+
+seed: 0
+device: cuda
+output_root: results
+
+data:
+  name: cifar10
+  root: ./data
+  num_classes: 10
+  batch_size: 128
+  num_workers: 4
+
+model:
+  name: resnet18
+  intermediate_layer: avgpool          # name of layer to hook for feature extraction
+  feature_dim: 512
+
+train:
+  epochs: 200
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 5.0e-4
+  scheduler: cosine
+  augment: standard                    # RandomCrop + HorizontalFlip
+  target_label: 0
+  poison_ratio: 0.10
+
+trigger:
+  # Set via CLI. Supported `kind` values:
+  #   badnets, blended, wanet, sig,
+  #   synth_pix, synth_feat
+  kind: badnets
+  # Hyperparameters per trigger kind handled inside triggers.py
+  params: {}
+
+editor:
+  k_values:   [1, 2, 4, 8, 16, 32, 64, 128, 256]
+  alpha_values: [0.1, 0.3, 0.5, 0.7, 0.9, 1.0]
+  oracle_n: 5000                       # number of paired (clean, triggered) for Oracle U
+
+eval:
+  kappa_values: [0.5, 1.0, 2.0]        # weightings for J_kappa = ASR + kappa * dAcc
+  exclude_target_for_asr: true
+
+analyze:
+  knee_method: max_ratio               # k* = argmax_k (sigma_k - sigma_{k+1}) / sigma_k
